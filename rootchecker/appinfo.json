@@ -1,0 +1,10 @@
+{
+  "id": "com.nextdroider.rootchecker",
+  "version": "1.0.1",
+  "vendor": "NEXTDROIDER",
+  "type": "web",
+  "main": "index.html",
+  "title": "NextDroid Root Checker",
+  "icon": "icon.png",
+  "appDescription": "Локальная диагностика root-доступа через Homebrew Channel service"
+}
