@@ -1,0 +1,50 @@
+{
+  "paging": {
+    "page": 1,
+    "count": 2,
+    "maxPage": 1,
+    "itemsTotal": 2
+  },
+  "packages": [
+    {
+      "id": "io.github.sarahahzub.webosatl",
+      "title": "ATL WebOS",
+      "iconUri": "https://raw.githubusercontent.com/sarahahzub/WebOS-ATL/main/manager/build/manager/art/icon.png",
+      "manifest": {
+        "id": "io.github.sarahahzub.webosatl",
+        "version": "0.2.261",
+        "type": "native",
+        "title": "ATL WebOS",
+        "appDescription": "Android apps on your TV, without root: each Android app becomes its own webOS app",
+        "iconUri": "https://raw.githubusercontent.com/sarahahzub/WebOS-ATL/main/manager/build/manager/art/icon.png",
+        "sourceUrl": "https://github.com/sarahahzub/WebOS-ATL",
+        "rootRequired": false,
+        "ipkUrl": "https://github.com/sarahahzub/WebOS-ATL/releases/download/v0.2.261/io.github.sarahahzub.webosatl_0.2.261_arm.ipk",
+        "ipkHash": {
+          "sha256": "20296834d693cb21e77febfe4d26abee54faef2bf329eb8165ec76f105f75979"
+        },
+        "ipkSize": 84281046
+      }
+    },
+    {
+      "id": "com.nextdroider.rootchecker",
+      "title": "NextDroid Root Checker",
+      "iconUri": "https://raw.githubusercontent.com/NEXTDROIDER/webos-repo/main/rootchecker/icon.png",
+      "manifest": {
+        "id": "com.nextdroider.rootchecker",
+        "version": "1.0.0",
+        "type": "web",
+        "title": "NextDroid Root Checker",
+        "appDescription": "Локальная диагностика root-доступа на LG webOS TV: UID/GID, su, SELinux, архитектура и версия ядра.",
+        "iconUri": "https://raw.githubusercontent.com/NEXTDROIDER/webos-repo/main/rootchecker/icon.png",
+        "sourceUrl": "https://github.com/NEXTDROIDER/webos-repo",
+        "rootRequired": false,
+        "ipkUrl": "https://raw.githubusercontent.com/NEXTDROIDER/webos-repo/main/com.nextdroider.rootchecker_1.0.0_all.ipk",
+        "ipkHash": {
+          "sha256": "35b2cc472af14e19d588131a26534198048d0e7607130393717d603401e34ce3"
+        },
+        "ipkSize": 5444
+      }
+    }
+  ]
+}
