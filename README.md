@@ -11,7 +11,7 @@
 
 ## Установка Root Checker
 
-Скачайте [IPK-пакет](https://github.com/NEXTDROIDER/webos-repo/blob/main/com.nextdroider.rootchecker_1.0.0_all.ipk) и установите его на совместимый телевизор LG webOS с помощью доступного для вашей конфигурации инструмента установки homebrew-приложений.
+Скачайте [IPK-пакет](https://github.com/NEXTDROIDER/webos-repo/blob/main/com.nextdroider.rootchecker_latest_all.ipk) и установите его на совместимый телевизор LG webOS с помощью доступного для вашей конфигурации инструмента установки homebrew-приложений.
 
 Иконка приложения: [rootchecker/icon.png](rootchecker/icon.png).
 
