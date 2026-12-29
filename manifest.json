@@ -41,7 +41,7 @@
         "rootRequired": false,
         "ipkUrl": "https://raw.githubusercontent.com/NEXTDROIDER/webos-repo/main/com.nextdroider.rootchecker_latest_all.ipk",
         "ipkHash": {
-          "sha256": "35b2cc472af14e19d588131a26534198048d0e7607130393717d603401e34ce3"
+          "sha256": "5f2dd2520a28c456940fa26966e15b7dc9cbe20c9f00b20dca4faae47cbde90f"
         },
         "ipkSize": 5952
       }
