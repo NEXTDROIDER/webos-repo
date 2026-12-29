@@ -39,7 +39,7 @@
         "iconUri": "https://raw.githubusercontent.com/NEXTDROIDER/webos-repo/main/rootchecker/icon.png",
         "sourceUrl": "https://github.com/NEXTDROIDER/webos-repo",
         "rootRequired": false,
-        "ipkUrl": "https://raw.githubusercontent.com/NEXTDROIDER/webos-repo/main/com.nextdroider.rootchecker_1.0.0_all.ipk",
+        "ipkUrl": "https://raw.githubusercontent.com/NEXTDROIDER/webos-repo/main/com.nextdroider.rootchecker_latest_all.ipk",
         "ipkHash": {
           "sha256": "35b2cc472af14e19d588131a26534198048d0e7607130393717d603401e34ce3"
         },
