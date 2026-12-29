@@ -7,7 +7,7 @@
 | Приложение | Версия | Описание |
 |---|---:|---|
 | [ATL WebOS](https://github.com/sarahahzub/WebOS-ATL) | 0.2.261 | Запуск Android-приложений на webOS. |
-| **NextDroid Root Checker** | 1.0.0 | Локальная диагностика root-доступа: UID/GID, наличие `su`, SELinux, архитектура и версия ядра. |
+| **NextDroid Root Checker** | 1.0.1 | Локальная диагностика root-доступа: UID/GID, наличие `su`, SELinux, архитектура и версия ядра. |
 
 ## Установка Root Checker
 
