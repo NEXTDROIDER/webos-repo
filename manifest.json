@@ -32,18 +32,18 @@
       "iconUri": "https://raw.githubusercontent.com/NEXTDROIDER/webos-repo/main/rootchecker/icon.png",
       "manifest": {
         "id": "com.nextdroider.rootchecker",
-        "version": "1.0.0",
+        "version": "1.0.2",
         "type": "web",
         "title": "NextDroid Root Checker",
-        "appDescription": "Локальная диагностика root-доступа на LG webOS TV: UID/GID, su, SELinux, архитектура и версия ядра.",
+        "appDescription": "Локальная диагностика UID/GID и root-доступа через Homebrew Channel exec service.",
         "iconUri": "https://raw.githubusercontent.com/NEXTDROIDER/webos-repo/main/rootchecker/icon.png",
-        "sourceUrl": "https://github.com/NEXTDROIDER/webos-repo",
+        "sourceUrl": "https://github.com/NEXTDROIDER/webos-repo/tree/main/rootchecker",
         "rootRequired": false,
         "ipkUrl": "https://raw.githubusercontent.com/NEXTDROIDER/webos-repo/main/com.nextdroider.rootchecker_latest_all.ipk",
         "ipkHash": {
-          "sha256": "8cde74c36c7a298bc32b4518532a39319977c63438498342ead683659e83baa5"
+          "sha256": "97b62f54b19ac6b558a790cf31bf50426a1ad5ed5057b1d89d24193dce65bd19"
         },
-        "ipkSize": 5952
+        "ipkSize": 4828
       }
     }
   ]

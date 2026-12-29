@@ -1,57 +1,34 @@
 # NEXTDROIDER webOS Repository
 
-Каталог приложений и пакетов для телевизоров **LG webOS** от NEXTDROIDER.
+Каталог приложений для телевизоров LG webOS.
 
 ## Приложения
 
-| Приложение | Версия | Описание |
-|---|---:|---|
-| [ATL WebOS](https://github.com/sarahahzub/WebOS-ATL) | 0.2.261 | Запуск Android-приложений на webOS. |
-| **NextDroid Root Checker** | 1.0.1 | Локальная диагностика root-доступа: UID/GID, наличие `su`, SELinux, архитектура и версия ядра. |
+| Приложение | Версия | Тип | Описание |
+|---|---:|---|---|
+| [ATL WebOS](https://github.com/sarahahzub/WebOS-ATL) | 0.2.261 | native | Запуск Android-приложений на webOS. |
+| NextDroid Root Checker | 1.0.2 | web | Проверка UID/GID, root-доступа, su, SELinux, архитектуры и ядра через Homebrew Channel. |
 
-## Установка Root Checker
+## NextDroid Root Checker 1.0.2
 
-Скачайте [IPK-пакет](https://github.com/NEXTDROIDER/webos-repo/blob/main/com.nextdroider.rootchecker_latest_all.ipk) и установите его на совместимый телевизор LG webOS с помощью доступного для вашей конфигурации инструмента установки homebrew-приложений.
+- **IPK:** [com.nextdroider.rootchecker_latest_all.ipk](com.nextdroider.rootchecker_latest_all.ipk)
+- **SHA-256:** `97b62f54b19ac6b558a790cf31bf50426a1ad5ed5057b1d89d24193dce65bd19`
+- **Размер:** 4828 байт
+- **Package ID:** `com.nextdroider.rootchecker`
+- **Архитектура:** `all`
 
-Иконка приложения: [rootchecker/icon.png](rootchecker/icon.png).
+Приложение вызывает службу Homebrew Channel: `luna://org.webosbrew.hbchannel.service/exec`.
 
-### Важно
+Запускается фиксированная диагностическая команда чтения системной информации. Пользовательский ввод не передаётся в shell. Для работы необходим установленный и доступный Homebrew Channel.
 
-Root Checker использует локальный сервис Homebrew Channel:
+## Установка
 
-`luna://org.webosbrew.hbchannel.service/exec`
+Скачайте IPK по ссылке выше и установите его доступным для вашей конфигурации инструментом установки homebrew-приложений webOS.
 
-Для выполнения диагностики этот сервис должен быть установлен и доступен на телевизоре. Если сервис отсутствует или вызов запрещён, приложение сообщит, что проверка недоступна. Само наличие приложения **не означает**, что телевизор имеет root-доступ.
+## Репозиторий
 
-## Каталог
+- Каталог пакетов: [manifest.json](manifest.json)
+- Исходники приложения: [rootchecker/](rootchecker/)
+- Issues: https://github.com/NEXTDROIDER/webos-repo/issues
 
-Основной индекс пакетов: [manifest.json](manifest.json).
-
-В манифесте перечислены приложения и ссылки на их IPK-пакеты и иконки.
-
-## Структура репозитория
-
-```text
-.
-├── manifest.json
-├── atl.manifest.json
-├── com.nextdroider.rootchecker_1.0.0_all.ipk
-└── rootchecker/
-    └── icon.png
-```
-
-## Разработка и обновление каталога
-
-При добавлении или обновлении приложения:
-
-1. Добавьте IPK и иконку в репозиторий.
-2. Подготовьте запись приложения с уникальным идентификатором и версией.
-3. Обновите `manifest.json`, сохранив записи остальных приложений.
-4. Проверьте, что ссылки на файлы доступны и соответствуют фактическим именам.
-5. Для IPK указывайте актуальные SHA-256 и размер файла в байтах.
-
-## Поддержка
-
-Сообщайте об ошибках и предлагайте улучшения через [Issues](https://github.com/NEXTDROIDER/webos-repo/issues).
-
-© NEXTDROIDER
+При публикации новой сборки обновляйте IPK, SHA-256 и размер в `manifest.json` одновременно.
