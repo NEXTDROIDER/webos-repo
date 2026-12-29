@@ -51,17 +51,17 @@
       "title": "Eaglercraft 1.0",
       "manifest": {
         "id": "com.nextdroider.eaglercraft",
-        "version": "1.0.0",
+        "version": "1.0.1",
         "type": "web",
         "title": "Eaglercraft 1.0",
-        "appDescription": "Eaglercraft 1.0 WASM-GC with built-in LG Magic Remote controls.",
+        "appDescription": "Eaglercraft launcher that redirects to the hosted LG Magic Remote edition.",
         "sourceUrl": "https://github.com/NEXTDROIDER/webos-repo",
         "rootRequired": false,
         "ipkUrl": "https://raw.githubusercontent.com/NEXTDROIDER/webos-repo/refs/heads/main/Eaglercraft_1.0_LG_Magic_Remote.ipk",
         "ipkHash": {
-          "sha256": "4eeb0f60811f5a30bfb1b78db12e9946486d951b0830a4a7ca62512a391896ca"
+          "sha256": "7169aab68e448f1048400117f977872d713df8532dc8d3ad272bb34182045542"
         },
-        "ipkSize": 14446854
+        "ipkSize": 1746
       }
     }
   ]
